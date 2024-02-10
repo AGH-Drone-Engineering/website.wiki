@@ -15,15 +15,15 @@ Deploymenty używają VPN AGH do wrzucania na serwer plików zbudowanej strony. 
 ![image](https://github.com/AGH-Drone-Engineering/website/assets/37718435/a99828e7-e02f-4782-890f-3c1a4630cc7a)
 1. Zjedź do sekcji "Repository secrets" i znajdź sekret o nazwie `OVPN_TLS_AUTH_KEY`. Kliknij "Edit"<br/>
 ![image](https://github.com/AGH-Drone-Engineering/website/assets/37718435/f9266de0-da0f-4052-b873-4611f253bcff)
-1. Jako nową wartość sekretu wklej tekst wycięty w kroku 4 z pliku konfiguracyjnego"<br/>
+1. Jako nową wartość sekretu wklej tekst wycięty w kroku 4 z pliku konfiguracyjnego<br/>
 ![image](https://github.com/AGH-Drone-Engineering/website/assets/37718435/e569775d-8afe-45b4-bb0a-5784ac43f019)<br/>
-**WAŻNE** wklejona tutaj wartość nie powinna zawierać linijek z `<tls-auth>` i `</tls-auth>`
+**WAŻNE** wklejona tutaj wartość **nie powinna** zawierać linijek z `<tls-auth>` i `</tls-auth>`
 1. Zapisz zmiany
 1. Wróć do pliku pobranego z panelu AGH, tym razem wytnij wartość znajdującą się pomiędzy `<key>` a `</key>`<br/>
 ![image](https://github.com/AGH-Drone-Engineering/website/assets/37718435/bce5a787-1e90-47fc-a9c0-1629df0b573c)
 1. Wklej wyciętą wartość do sekretu repozytorium `OVPN_CLIENT_KEY` (procedura taka sama jak z poprzednim secretem)<br/>
 ![image](https://github.com/AGH-Drone-Engineering/website/assets/37718435/f0ad2341-90ea-40a4-b515-e8753ebf5d73)<br/>
-**WAŻNE** wartość również nie powinna zawierać tagów `<key>` oraz `</key>`
+**WAŻNE** wartość również **nie powinna** zawierać tagów `<key>` oraz `</key>`
 1. Zapisz plik konfiguracyjny VPN. Finalna zawartość pliku powinna wyglądać mniej więcej w ten sposób<br/>
 ![image](https://github.com/AGH-Drone-Engineering/website/assets/37718435/130c2ac4-0efc-41f2-981a-c7d5e79ca1b4)
 1. Gotowy plik wrzuć do repo do ścieżki określonej przez zmienną repozytorium `OVPN_CONFIG_FILE` (obecnie to `.github/workflows/agh-vpn.ovpn`)
