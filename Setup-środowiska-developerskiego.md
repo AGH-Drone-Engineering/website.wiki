@@ -94,6 +94,6 @@
     ```
     Jednym z potencjalnych rozwiązań tego problemu jest uruchomienie następującej komendy:
     ```bash
-    npm install --location=global @graphql-codegen/typescript
+    npm install --location=global @graphql-codegen/typescript @graphql-codegen/typescript-operations
     ```
     i spróbowanie ponownego uruchomienia aplikacji. Jeżeli to nie pomoże, to nie wiem co xD. Jest to problem którego definitywnego rozwiązania jeszcze nie znalazłem, ciężko to idzie ogółem.
