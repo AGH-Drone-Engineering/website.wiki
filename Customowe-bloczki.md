@@ -25,7 +25,7 @@ Instrukcja ta zakłada, że mamy uruchomioną lokalną instancję wordpressa, zg
    ![image-3](https://github.com/AGH-Drone-Engineering/website/assets/37718435/f925ad08-29a5-43c9-b1e5-c80f3bb7b0c3)<br/>
    Po wygenerowaniu plików plik z komponentem powinien wyglądać mniej wiecej tak<br/>
    ![image-4](https://github.com/AGH-Drone-Engineering/website/assets/37718435/6987ab36-3007-4645-bc88-74409e0db96b)<br/>
-1. W nowo wygenerowanym pliku z komponentem uzupełniamy query fragment komponentu o skonfigurowane wcześniej w pliku `block.json` atrybuty (IDE samo powinno je podpowiedzieć, ew może być wymagany restart rozszerzenia do graphql aby odświeżyć schema)
+1. W nowo wygenerowanym pliku z komponentem uzupełniamy query fragment komponentu o skonfigurowane wcześniej w pliku `block.json` atrybuty (IDE samo powinno je podpowiedzieć, ew może być wymagany restart rozszerzenia do graphql aby odświeżyć schema)<br/>
    ![image-7](https://github.com/AGH-Drone-Engineering/website/assets/37718435/0371f99e-b4b7-4336-98f2-c0672bd7c0c0)<br/>
 1. Stworzony komponent dopisać do pliku `blocks/index.ts` pod kluczem `Custom<NazwaBloku>`<br/>
    ![image-9](https://github.com/AGH-Drone-Engineering/website/assets/37718435/3e30419e-29b9-446b-82e4-ff18800bfa4b)<br/>
