@@ -28,3 +28,4 @@ Deploymenty używają VPN AGH do wrzucania na serwer plików zbudowanej strony. 
 ![image](https://github.com/AGH-Drone-Engineering/website/assets/37718435/130c2ac4-0efc-41f2-981a-c7d5e79ca1b4)
 1. Gotowy plik wrzuć do repo do ścieżki określonej przez zmienną repozytorium `OVPN_CONFIG_FILE` (obecnie to `.github/workflows/agh-vpn.ovpn`)
 1. Zacommituj zmianę, po zmergowaniu zmiany do deva deployment powinien przejść jak należy
+1. Potem aby zaktualizować produkcję, wykonaj merge dev -> master
