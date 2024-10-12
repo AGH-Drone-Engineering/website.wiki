@@ -96,4 +96,4 @@
     ```bash
     npm install --location=global @graphql-codegen/typescript @graphql-codegen/typescript-operations
     ```
-    i spróbowanie ponownego uruchomienia aplikacji. Jeżeli to nie pomoże, to nie wiem co xD. Jest to problem którego definitywnego rozwiązania jeszcze nie znalazłem, ciężko to idzie ogółem.
+    i spróbowanie ponownego uruchomienia aplikacji. Czasami też pomaga próbowanie po parę razy, za którymś czasem zaskoczy. Było o tym issue na repo graphql-codegen, ale zamknęli bo "nie da się zreprodukować" xd
